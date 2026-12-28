@@ -40,7 +40,7 @@
   },
   "devDependencies": {
     "@faker-js/faker": "^10.6.0",
-    "@nestjs/cli": "^12.0.15",
+    "@nestjs/cli": "^12.1.0",
     "@nestjs/schematics": "^12.1.0",
     "@nestjs/testing": "^9.2.1",
     "prisma": "^8.0.1",
